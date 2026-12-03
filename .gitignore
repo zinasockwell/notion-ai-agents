@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+
+# Run results (contain real workspace data)
+output/
+logs/
+
+# Local and generated files
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Older script versions, superseded by the notebooks
+*.bak
